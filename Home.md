@@ -8,7 +8,8 @@ struct MyType {
    LANGULUS_NAME() "MyType";
 };
 ```
-These can be read back at compile-time upon reflection, using concepts and SFINAE to populate a global type-info instance (i.e. `MetaData`), and registering it in a centralized location. This type-info can later be used to compare type-erased containers, perform serialization/deserialization, construction/destruction, and so on.
+These types and constexpr variables never modify the type's size, and aim to be totally non-intrusive.
+They can be read back at compile-time upon reflection (upon calling `MetaOf<T>`), using concepts and SFINAE to populate a global type-info instance (i.e. `MetaData`), and registering it in a centralized location. This type-info can later be used to compare type-erased containers, perform serialization/deserialization, construction/destruction, and so on.
 See the full catalogue of reflection options [here](https://github.com/Langulus/RTTI/wiki/Reflection).
 
 Built-in types are handled by the library itself, and are reflected with imposed bases, so you can differentiate signed/unsigned integers at runtime by checking reflected bases.
