@@ -17,7 +17,7 @@ Built-in types are handled by the library itself, and are reflected with imposed
 
 The library is well tested against niche C++ specifics like virtual bases, aggregate types, compiler inconsistencies - providing a consistent and error-free representation of types.
 
-The library has the capability of reflecting additional construction/assignment so-called `intents`, that are implemented seamlessly on top of standard C++ move/copy semantics. Such intents are used in all Langulus libraries and plug-ins, see [intents](https://github.com/Langulus/RTTI/wiki/Intent) for more information about them.
+The library has the capability of reflecting additional construction/assignment so-called `intents`, that are implemented seamlessly on top of standard C++ move/copy semantics. Such intents are used in all Langulus libraries and plug-ins - see [intents](https://github.com/Langulus/RTTI/wiki/Intent).
 
 `Langulus::RTTI` also supports reflecting the same type from multiple libraries, elegantly checking versions and keeping track of conflicts at runtime. See [reflecting from shared libraries](https://github.com/Langulus/RTTI/wiki/Reflecting-from-shared-libraries).
 
