@@ -23,4 +23,4 @@ The library has the capability of reflecting additional construction/assignment 
 
 ⚠️ Currently, the library doesn't support customization points for third-party types that are outside your reach. You should either rely on the default reflection, or work around that, by modifying their reflection at runtime.
 
-The library also provides an extension to [Langulus::CT](https://github.com/Langulus/Core/wiki/Basic-Concepts) concept library, with concepts related to type inspection and reflection.
+The library also provides an extension to [Langulus::CT](https://github.com/Langulus/Core/wiki/Basic-Concepts) concept library, with concepts related to [type inspection and reflection](https://github.com/Langulus/RTTI/wiki/Concepts).
