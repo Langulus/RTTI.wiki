@@ -11,8 +11,8 @@ struct MyType {
 These can be read back at compile-time upon reflection, using concepts and SFINAE to populate a global type-info instance (i.e. `MetaData`), and registering it in a centralized location. This type-info can later be used to compare type-erased containers, perform serialization/deserialization, construction/destruction, and so on.
 See the full catalogue of reflection options [here](https://github.com/Langulus/RTTI/wiki/Reflection).
 
-Built-in types are handled by the library itself, and are reflected with imposed bases, so you can differentiate signed/unsigned integers at runtime, by checking reflected bases.
-The library is well tested with niche C++ type specifics like virtual bases, aggregate types, compiler specifics - providing a consistent and error-free representation of types.
+Built-in types are handled by the library itself, and are reflected with imposed bases, so you can differentiate signed/unsigned integers at runtime by checking reflected bases.
+The library is well tested against niche C++ specifics like virtual bases, aggregate types, compiler inconsistencies - providing a consistent and error-free representation of types.
 The library has the capability of reflecting additional construction/assignment intents, that are implemented seamlessly on top of standard C++ move/copy semantics. These so called `Intents` are used in all Langulus libraries and plug-ins. See [intents](https://github.com/Langulus/RTTI/wiki/Intent) for more information about those.
 
 `Langulus::RTTI` also supports reflecting the same type from multiple libraries, elegantly checking versions and keeping track of conflicts at runtime. See [reflecting from shared libraries](https://github.com/Langulus/RTTI/wiki/Reflecting-from-shared-libraries).
